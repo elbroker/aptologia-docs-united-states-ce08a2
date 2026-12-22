@@ -1,0 +1,13 @@
+# Montpelier, ID Rent Calculator: How Much Can I Afford?
+
+> The typical rent in Montpelier, ID is $535. To keep it at 30% of income, you need about $21,400 a year; the median household makes $61,375.
+
+## Data summary
+
+1. What salary do you need to rent in Montpelier? About $21,400 a year for the typical rent of $535.
+2. What rent can I afford on $60,000 in Montpelier? $1,500 a month at 30% of income, above the typical rent.
+3. The typical rent in Montpelier, ID is $535. To keep it at 30% of income, you need about $21,400 a year; the median household makes $61,375.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent-calculator/montpelier-id](https://www.aptologia.com/us/rent-calculator/montpelier-id)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
